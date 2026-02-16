@@ -1,0 +1,11 @@
+[project]
+name = "KidsGroupPlanner"
+version = "0.1.0"
+description = "Takes a .csv list of x kids which have each ticked between 1 and y options and assigns them into equally sized groups."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.0.2",
+    "pandas>=2.3.3",
+    "typer>=0.23.1",
+]
